@@ -60,4 +60,4 @@ function csv(file,rows){const content=rows.map(r=>r.map(x=>'"'+String(x).replace
 $('exportCosts').onclick=()=>{csv('qoraflow-sample-costs.csv',[['Fictional employee','Scheduled hours','Fictional rate','Base cost only'],...employees.map(e=>[e.name,employeeHours(e.id),e.rate,(employeeHours(e.id)*e.rate).toFixed(2)])]);log('CSV de costo ficticio exportado','Sample cost CSV exported');render();};
 $('exportAudit').onclick=()=>{log('Registro de ejemplo exportado','Sample log exported');csv('qoraflow-sample-audit.csv',[['UTC','Activity'],...audit.map(a=>[a.time,a[lang]])]);render();};
 reset();
-</script></body></html>
+</script><script defer src="/assets/bq-traffic.js"></script></body></html>
